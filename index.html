@@ -46,15 +46,7 @@
     background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);
     border-radius:999px;padding:6px 16px;font-size:.85rem;font-weight:600;align-self:flex-start;
   }
-  .pdf-bar{display:flex;justify-content:flex-end;margin-bottom:14px;}
-  .pdf-btn{
-    display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;
-    border:none;border-radius:8px;padding:10px 18px;font-family:inherit;font-size:.9rem;font-weight:600;
-    cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15);
-  }
-  .pdf-btn:hover{background:#000;}
   @media print{
-    .pdf-bar{display:none !important;}
     body{background:#fff;}
     .wrap{padding:0;max-width:100%;}
     header.hero{
@@ -67,9 +59,6 @@
   }
 </style>
 <div class="wrap">
-  <div class="pdf-bar">
-    <button class="pdf-btn" id="pdfBtn" type="button">⬇ Download as PDF</button>
-  </div>
   <header class="hero">
     <span class="avatar-wrap"><img class="avatar" src="avatar.jpg" alt="Said Ali"></span>
     <div>
@@ -226,10 +215,5 @@
   <footer>Said Ali · Dubai, UAE</footer>
 </div>
 
-<script>
-  document.getElementById('pdfBtn').addEventListener('click', function(){
-    window.print();
-  });
-</script>
 </body>
 </html>
