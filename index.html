@@ -95,7 +95,7 @@
   </header>
 
   <style>
-    section.card{background:var(--panel);border-radius:var(--radius);padding:30px 34px;margin-top:22px;border:1px solid var(--line);break-inside:avoid;page-break-inside:avoid;}
+    section.card{background:var(--panel);border-radius:var(--radius);padding:30px 34px;margin-top:22px;border:1px solid var(--line);}
     section.card h2{
       margin:0 0 14px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
       color:var(--accent);display:flex;align-items:center;gap:10px;
@@ -133,7 +133,7 @@
   <style>
     .timeline{position:relative;padding-left:26px;}
     .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line);}
-    .tl-item{position:relative;padding-bottom:28px;break-inside:avoid;page-break-inside:avoid;}
+    .tl-item{position:relative;padding-bottom:28px;}
     .tl-item:last-child{padding-bottom:0;}
     .tl-item::before{
       content:"";position:absolute;left:-26px;top:5px;width:14px;height:14px;border-radius:50%;
@@ -206,7 +206,7 @@
   </section>
 
   <style>
-    .cert-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;}
+    .cert-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;}
     .cert-list li{
       display:flex;align-items:center;gap:10px;font-size:.94rem;color:var(--ink);
       padding:10px 14px;border-radius:9px;background:#fafbfc;border:1px solid var(--line);
