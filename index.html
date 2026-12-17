@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Said Ali Experience</title>
+<meta name="claude:search" content="Interactive CV / resume page for Said Ali, Program Manager and Solution Architect in supply chain and CX. Shows a profile summary, skills, work history timeline and certifications in a clean, modern corporate layout with a light color scheme. Resembles a personal portfolio or digital resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f5f5f4; --panel:#ffffff; --ink:#1c1c1e; --sub:#44454a; --muted:#6b6d72;
+    --accent:#52525b; --accent-light:#eceef0; --line:#e2e2e4; --radius:14px;
+  }
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;line-height:1.5;}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+
+<style>
+  .wrap{max-width:900px;margin:0 auto;padding:48px 24px 80px;}
+  header.hero{
+    background:linear-gradient(135deg,#3f3f46 0%,#18181b 100%);
+    color:#fff;border-radius:var(--radius);padding:28px 32px;
+    display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end;
+    box-shadow:0 10px 30px -10px rgba(24,24,27,.35);
+  }
+  header.hero .avatar-wrap{
+    width:120px;height:120px;border-radius:10px;flex-shrink:0;overflow:hidden;display:block;
+    border:3px solid rgba(255,255,255,.55);box-shadow:0 4px 14px rgba(0,0,0,.25);
+  }
+  header.hero .avatar{
+    width:100%;height:100%;object-fit:cover;object-position:center 25%;transform:scale(1.6);
+  }
+  header.hero > div:nth-of-type(1){display:flex;flex-direction:column;align-items:flex-start;gap:2px;flex-wrap:wrap;justify-content:center;}
+  header.hero h1{margin:0 0 6px;font-size:2.1rem;font-weight:800;letter-spacing:-.02em;}
+  header.hero .role{font-size:1.05rem;font-weight:500;opacity:.92;margin:0 0 14px;}
+  header.hero .contact{display:flex;flex-wrap:wrap;gap:14px;font-size:.92rem;opacity:.95;}
+  header.hero .contact span{display:flex;align-items:center;gap:6px;white-space:nowrap;}
+  header.hero .contact a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);}
+  header.hero .badge{
+    background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);
+    border-radius:999px;padding:6px 16px;font-size:.85rem;font-weight:600;align-self:flex-start;
+  }
+</style>
+<div class="wrap">
+  <header class="hero">
+    <span class="avatar-wrap"><img class="avatar" src="avatar.jpg" alt="Said Ali"></span>
+    <div>
+      <h1>Said Ali</h1>
+      <p class="role">Service Delivery &amp; Implementation | Solution Architect</p>
+      <div class="contact">
+        <span>📍 Dubai, UAE</span>
+        <span>📞 <a href="tel:+971551084944">+971&nbsp;55&nbsp;108&nbsp;4944</a></span>
+        <span>✉️ <a href="mailto:said.ali@outlook.com">said.ali@outlook.com</a></span>
+      </div>
+    </div>
+    <div class="badge">14+ years experience</div>
+  </header>
+
+  <style>
+    section.card{background:var(--panel);border-radius:var(--radius);padding:30px 34px;margin-top:22px;border:1px solid var(--line);}
+    section.card h2{
+      margin:0 0 14px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+      color:var(--accent);display:flex;align-items:center;gap:10px;
+    }
+    section.card h2::after{content:"";flex:1;height:1px;background:var(--line);}
+    .summary p{margin:0 0 10px;color:var(--sub);font-size:1rem;}
+    .summary p:last-child{margin-bottom:0;}
+  </style>
+  <section class="card summary">
+    <h2>Professional Summary</h2>
+    <p>Program Manager and Solution Architect with 14+ years of experience delivering enterprise-scale supply chain and customer experience solutions across complex operational environments.</p>
+    <p>Specialized in designing and governing end-to-end platforms supporting ERP, WMS, TMS, OMS, and CX capabilities for both B2B and B2C business models.</p>
+    <p>Proven track record in leading multi-year programs, aligning business and technology strategy, and delivering scalable, integrated solutions that support order fulfillment, distribution, and customer engagement. Strong background in service delivery governance, system integration, and lifecycle management, ensuring platform stability, operational efficiency, and long-term value.</p>
+  </section>
+
+  <style>
+    .skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;}
+    .skill-item{
+      background:var(--accent-light);border-radius:10px;padding:14px 16px;font-size:.92rem;color:var(--ink);
+      border:1px solid #d9dadd;
+    }
+    .skill-item b{display:block;color:var(--accent);font-size:.82rem;margin-bottom:3px;}
+  </style>
+  <section class="card">
+    <h2>Key Experience &amp; Technical Expertise</h2>
+    <div class="skills-grid">
+      <div class="skill-item"><b>Operations &amp; Governance</b>Operations &amp; Support Design, Application Lifecycle Management (ALM), Change &amp; CR Governance, SOP &amp; SLA Design, IT Capacity Management</div>
+      <div class="skill-item"><b>Fulfillment &amp; Integration</b>Inventory, Fulfillment &amp; OSS Integration, ERP/WMS/OMS Integrations, Orchestration-driven Fulfillment</div>
+      <div class="skill-item"><b>Enterprise Architecture</b>Enterprise Integration Architecture, Data Flow Design, SQL &amp; Reporting</div>
+      <div class="skill-item"><b>Platform Strategy</b>Enterprise Architecture &amp; Governance, Platform Reuse &amp; ROI Optimization</div>
+      <div class="skill-item"><b>Program Leadership</b>Program &amp; Stakeholder Management, Business Cases, RFP Evaluation</div>
+    </div>
+  </section>
+
+  <style>
+    .timeline{position:relative;padding-left:26px;}
+    .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line);}
+    .tl-item{position:relative;padding-bottom:28px;}
+    .tl-item:last-child{padding-bottom:0;}
+    .tl-item::before{
+      content:"";position:absolute;left:-26px;top:5px;width:14px;height:14px;border-radius:50%;
+      background:var(--accent);border:3px solid var(--accent-light);
+    }
+    .tl-item .period{font-size:.8rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.04em;}
+    .tl-item h3{margin:4px 0 2px;font-size:1.08rem;}
+    .tl-item .sub{color:var(--muted);font-size:.92rem;margin-bottom:8px;}
+    .tl-item p.desc{margin:0 0 10px;color:var(--sub);font-size:.94rem;}
+    .tl-item ul{margin:0;padding-left:18px;color:var(--sub);font-size:.92rem;}
+    .tl-item li{margin-bottom:5px;}
+    .tl-item .ach-label{font-size:.78rem;font-weight:700;color:var(--ink);margin-bottom:6px;}
+  </style>
+  <section class="card">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="period">2012 — Present</div>
+        <h3>Program Manager | Solution Architect — SCM &amp; Customer CX</h3>
+        <div class="sub">Axiom Telecom — UAE</div>
+        <p class="desc">Led multi-year enterprise programs across supply chain and customer experience platforms supporting B2B and B2C models. Owned solution architecture, integration design, ALM governance, and operational readiness across multi-country environments.</p>
+        <div class="ach-label">Key Achievements</div>
+        <ul>
+          <li>Led national and enterprise last-mile delivery solution implementations.</li>
+          <li>Delivered the first robotic warehouse automation in the UAE integrated with ERP, WMS, and OMS.</li>
+          <li>Designed reusable enterprise integration architecture improving fulfillment accuracy and scalability.</li>
+          <li>Led RFP evaluations and technical-operational proposals for enterprise and SME clients.</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="period">2007 — 2012</div>
+        <h3>Head of Solution Architecture &amp; IT Operations</h3>
+        <div class="sub">Axiom Telecom — Egypt</div>
+        <p class="desc">Led solution architecture and IT operations ensuring stable, cost-effective enterprise systems and standardized operational processes.</p>
+        <div class="ach-label">Key Achievements</div>
+        <ul>
+          <li>Standardized IT operations and support models.</li>
+          <li>Delivered internal KPI and task management systems.</li>
+          <li>Improved warehouse and service operations through system-led process optimization.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .cert-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+    .cert-list li{
+      display:flex;align-items:center;gap:10px;font-size:.94rem;color:var(--ink);
+      padding:10px 14px;border-radius:9px;background:#fafbfc;border:1px solid var(--line);
+    }
+    .cert-list li::before{content:"✓";color:var(--accent);font-weight:700;}
+  </style>
+  <section class="card">
+    <h2>Certifications, Training &amp; Methodologies</h2>
+    <ul class="cert-list">
+      <li>Toyota Production System (TPS) &amp; Kaizen</li>
+      <li>A3 Problem Solving &amp; Root Cause Analysis</li>
+      <li>PMP Formal Training (18 contact hours)</li>
+      <li>COPC Project Implementation &amp; Operations Excellence Training (12 contact hours)</li>
+      <li>MCSD — Application Lifecycle Management</li>
+    </ul>
+  </section>
+
+  <style>
+    footer{text-align:center;margin-top:34px;color:var(--muted);font-size:.82rem;}
+  </style>
+  <footer>Said Ali · Dubai, UAE</footer>
+</div>
+
+</body>
+</html>
