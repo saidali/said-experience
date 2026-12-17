@@ -63,7 +63,7 @@
     display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:none;
     padding:12px 16px;font-family:inherit;font-size:.9rem;color:var(--ink);cursor:pointer;
   }
-  .share-menu button:hover{background:var(--accent-light);}
+  .share-menu button:hover, .share-menu a:hover{background:var(--accent-light);}
   .share-menu button + button{border-top:1px solid var(--line);}
   .share-toast{
     position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;
@@ -77,7 +77,7 @@
     <button class="share-btn" id="shareBtn" type="button">🔗 Share ▾</button>
     <div class="share-menu" id="shareMenu">
       <button id="copyLinkBtn" type="button">🔗 Copy link</button>
-      <button id="downloadPdfBtn" type="button">⬇ Download PDF</button>
+      <a id="downloadPdfLink" href="Said-Ali-Experience.pdf" download="Said-Ali-Experience.pdf" style="display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:12px 16px;font-size:.9rem;color:var(--ink);text-decoration:none;border-top:1px solid var(--line);box-sizing:border-box;">⬇ Download PDF</a>
     </div>
   </div>
   <header class="hero">
@@ -238,8 +238,6 @@
 
 <div class="share-toast" id="shareToast"></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script>
   (function(){
     var shareBtn = document.getElementById('shareBtn');
@@ -281,59 +279,8 @@
       document.body.removeChild(ta);
     }
 
-    document.getElementById('downloadPdfBtn').addEventListener('click', function(){
+    document.getElementById('downloadPdfLink').addEventListener('click', function(){
       menu.classList.remove('open');
-      var btn = this;
-      var originalText = btn.textContent;
-      btn.textContent = 'Preparing PDF…';
-      var shareBar = document.querySelector('.share-bar');
-      shareBar.style.visibility = 'hidden';
-
-      // Each top-level block (header + each section + footer) is captured on its own,
-      // so a page break only ever falls in the gap between blocks, never mid-card.
-      var blocks = Array.prototype.slice.call(
-        document.querySelectorAll('.wrap > header.hero, .wrap > section.card, .wrap > footer')
-      );
-
-      var pageWidthMm = 210, pageHeightMm = 297, marginMm = 10;
-      var contentWidthMm = pageWidthMm - marginMm * 2;
-      var gapMm = 5;
-
-      function renderAll(i, pdf, y, done){
-        if (i >= blocks.length) { done(pdf); return; }
-        html2canvas(blocks[i], { scale: 2, backgroundColor: null, useCORS: true }).then(function(canvas){
-          var imgData = canvas.toDataURL('image/jpeg', 0.95);
-          var imgHeightMm = (canvas.height * contentWidthMm) / canvas.width;
-          var maxBlockHeight = pageHeightMm - marginMm * 2;
-
-          if (imgHeightMm > maxBlockHeight) {
-            // Block taller than one page (rare, e.g. a very long section): place it on
-            // its own fresh page and let it simply extend past the margin rather than
-            // being sliced through arbitrarily.
-            if (y > marginMm) { pdf.addPage(); y = marginMm; }
-            pdf.addImage(imgData, 'JPEG', marginMm, y, contentWidthMm, imgHeightMm);
-            y = pageHeightMm; // force next block onto a new page
-          } else {
-            if (y + imgHeightMm > pageHeightMm - marginMm) {
-              pdf.addPage();
-              y = marginMm;
-            }
-            pdf.addImage(imgData, 'JPEG', marginMm, y, contentWidthMm, imgHeightMm);
-            y += imgHeightMm + gapMm;
-          }
-          renderAll(i + 1, pdf, y, done);
-        }).catch(function(){
-          renderAll(i + 1, pdf, y, done);
-        });
-      }
-
-      var jsPDF = window.jspdf.jsPDF;
-      var pdf = new jsPDF('p', 'mm', 'a4');
-      renderAll(0, pdf, marginMm, function(finishedPdf){
-        shareBar.style.visibility = 'visible';
-        btn.textContent = originalText;
-        finishedPdf.save('Said-Ali-Experience.pdf');
-      });
     });
   })();
 </script>
